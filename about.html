@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penyakit Kulit Akibat Kerja - SafeSkinEdu.org</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/config.json">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+    
+    <header>
+        <h1>SafeSkinEdu.org</h1>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <img src="images/logo (2).png" class="logo-left" alt="SafeSkinEdu.org">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="video.html">About Us</a></li>
+                <li><a href="apd.html">Pengertian APD</a></li>
+                <li><a href="risks.html">APD Pencegah Penyakit Kulit Akibat Kerja</a></li>
+                <li><a href="usage.html">Penggunaan APD yang Tepat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div class="about-container">
+            <h2>Penyakit Kulit Akibat Kerja</h2>
+            <p>Penyakit kulit akibat kerja (juga dikenal sebagai dermatosis akibat kerja) merupakan salah satu penyakit terkait dengan kulit yang disebabkan oleh paparan bahaya di tempat kerja. Penyakit Kulit Akibat Kerja merupakan salah satu masalah utama di lingkungan kerja dimana sekitar 30–45%. Penyakit akibat kerja adalah penyakit kulit tentunya ini akan mempengaruhi kualitas hidup para pekerja. Bahaya kimia yang paling relevan adalah iritan, sensitisasi, fotosensitasi iritan, dan agen penyebab jerawat. Bahaya biologis yakni bakteri, jamur, virus, hingga parasit kulit. Bahaya fisik meliputi gesekan, tekanan mekanis, radiasi, dan suhu.</p>
+            <button class="toggle-references">Referensi</button>
+            <div class="references">
+                <p><i>Srinivas, C. R., & Sethy, M. (2022). Occupational Dermatoses. Indian dermatology online journal, 14(1), 21–31.</i></p>
+            </div>
+            <h2>Contoh Penyakit Kulit Akibat Kerja</h2>
+            <p>Penyakit kulit akibat kerja yang umumnya ditemukan di lingkungan kerja yakni dermatitis kontak akibat kerja, yang mencangkup beberapa jenis yang berbeda diantaranya dermatitis kontak iritan, yang terjadi ketika kulit terpapar bahan-bahan yang merusak lapisan pelindungnya; dermatitis kontak alergi, yang timbul sebagai reaksi alergi terhadap zat tertentu; urtikaria kontak, yang ditandai dengan munculnya ruam gatal dan bengkak pada kulit; serta penyakit kulit akibat kerja lainya seperti bahaya sinar ultraviolet, jerawat, kelainan pigmentasi dan penyakit kulit radioaktif.</p>
+            <p>Terakhir diperbaharui: 07 Agustus 2026</p>
+            <p>Ditinjau oleh: Manuela Rahayaan, dr. Dr. Reza Yuridian Purwoko, SpDVE FINSDV FAADV, dr. Ivan Adrian Montolalu, MKK, Sp.Ok, Davina Ritzky Amarina</p>
+            <button class="toggle-references">Referensi</button>
+            <div class="references">
+                <p><i>Srinivas, C. R., & Sethy, M. (2022). Occupational Dermatoses. Indian dermatology online journal, 14(1), 21–31.</i></p>
+                <p><i>Prakoeswa, C. R. S., Damayanti, D., Anggraeni, S., Umborowati, M. A., Sawitri, S., Astindari, A., & Yuindartanto, A. (2022). Occupational contact dermatitis among healthcare workers in the COVID-19 Isolation ward. International Journal of Health Sciences, 6(S9), 1918–1926.</i></p>
+                <p><i>Dobashi, K., Akiyama, K., Usami, A., Yokozeki, H., Ikezawa, Z., Tsurikisawa, N., Nakamura, Y., Sato, K., Okumura, J., Takayama, K., & Committee for Japanese Guideline for Diagnosis and Management of Occupational Allergic Disease, The Japanese Society of Allergology. (2017). Japanese guidelines for occupational allergic diseases.</i></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 SafeSkinEdu.org Website</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            var coll = document.getElementsByClassName("collapsible");
+            for (var i = 0; i < coll.length; i++) {
+                coll[i].addEventListener("click", function() {
+                    this.classList.toggle("active");
+                    var content = this.nextElementSibling;
+                    if (content.style.display === "block") {
+                        content.style.display = "none";
+                    } else {
+                        content.style.display = "block";
+                    }
+                });
+            }
+
+            const toggleButtons = document.querySelectorAll('.toggle-references');
+            const references = document.querySelectorAll('.references');
+
+            references.forEach(ref => ref.style.display = 'none');
+
+            toggleButtons.forEach((button, index) => {
+                button.addEventListener('click', function() {
+                    const ref = references[index];
+                    if (ref.style.display === 'none') {
+                        ref.style.display = 'block';
+                    } else {
+                        ref.style.display = 'none';
+                    }
+                });
+            }); 
+            const navToggle = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('.nav');
+
+            navToggle.addEventListener('click', function() {
+                nav.classList.toggle('active');
+            });
+        });
+    </script>
+
+    <script id="messenger-widget-b" src="https://cdn.botpenguin.com/website-bot.js" defer>66be2b3e7679f567001b8f74,66be2b120a6ae501b01a74d5</script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

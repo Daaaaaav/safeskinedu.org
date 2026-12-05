@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengertian APD - SafeSkinEdu.org</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/config.json">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+    
+    <header>
+        <h1>SafeSkinEdu.org</h1>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <img src="images/logo (2).png" class="logo-left" alt="SafeSkinEdu.org">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="video.html">About Us</a></li>
+                <li><a href="about.html">Penyakit Kulit Akibat Kerja</a></li>
+                <li><a href="risks.html">APD Pencegah Penyakit Kulit Akibat Kerja</a></li>
+                <li><a href="usage.html">Penggunaan APD yang Tepat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="apd">
+        <h2>Pengertian Alat Pelindung Diri</h2>
+        <p>Alat pelindung diri, biasa disebut dengan “APD”, adalah perlengkapan yang digunakan untuk melindungi tubuh pekerja dan meminimalkan paparan terhadap bahaya yang menyebabkan cedera dan penyakit serius di tempat kerja. Cedera dan penyakit ini mungkin disebabkan oleh kontak dengan bahaya kimia, radiologi, fisik, listrik, mekanik, atau bahaya di tempat kerja lainnya.</p>
+    </div>
+        <button type="button" class="collapsible">Mengapa harus menggunakan Alat Pelindung Diri?</button>
+        <div class="content">
+            <p>Penggunaan Alat pelindung diri di tempat kerja merupakan salah satu upaya dalam mendukung Kesehatan dan keselamatan pekerja di lingkungan kerja. Penggunaan alat pelindung diri dapat meminimalkan resiko kecelakaan dan penyakit terkait pekerjaan. Kurangnya Kesadaran dan pengetahuan pekerja terkait alat pelindung diri merupakan salah satu faktor utama yang menyebabkan pekerja tidak menggunakan Alat Pelindung Diri.</p>
+        </div>
+        <button type="button" class="collapsible">Apa yang dapat dilakukan untuk memastikan penggunaan alat pelindung diri yang benar?</button>
+        <div class="content">
+            <p>Penggunaan alat pelindung diri harus disesuaikan dengan potensi bahaya yang ada di tempat kerja. Pekerja wajib memahami cara penggunaan serta memelihara dan menjaga kebersihan alat pelindung diri.Perlindungan diri saat bekerja melalui penggunaan alat pelindung diri adalah hal yang sangat penting untuk diperhatikanSemua alat pelindung diri harus dirancang dan dibuat dengan aman, serta harus dipelihara dengan cara yang bersih dan dapat diandalkan. Ini harus pas dengan nyaman, mendorong penggunaan oleh pekerja.</p>
+        </div>
+        <p>Terakhir diperbaharui: 07 Agustus 2026</p>
+        <p>Ditinjau oleh: Manuela Rahayaan, Dr. Reza Yuridian Purwoko, SpDVE FINSDV FAADV, Dr. Ivan Adrian Montolalu, M.K.K., Sp.Ok, Davina Ritzky Amarina</p>
+        <button class="toggle-references">Referensi</button>
+        <div class="references">
+            <p><i>Lazarus, L., Putra, G., Ramadhan, A. R., & Wicaksana, M. A. (2026). Analisis Peran Hukum Ketenagakerjaan Dalam Meningkatkan Jaminan Kesehatan dan Keselamatan Pekerja di Tempat Kerja. Madani: Jurnal Ilmiah Multidisiplin, 2(5).</i></p>
+            <p><i>Occupational Safety and Health Administration.</i></p>
+            <p><i>Putri, K. (2018). Analisis Faktor yang Berhubungan dengan Kepatuhan Menggunakan Alat Pelindung Diri. Indonesian Journal of Occupational Safety and Health, 6(3), pp. 311–320.</i></p>
+            <p><i>United States Department of Labor. Occupational Safety and Health Administration. Personal Protective Equipment.</i></p>
+            <p><i>United States Department of Labor. Occupational Safety and Health Administration. Recommended Practices for Safety and Health Programs.</i></p>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 SafeSkinEdu.org Website</p>
+    </footer>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var coll = document.getElementsByClassName("collapsible");
+        for (var i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.display === "block") {
+                    content.style.display = "none";
+                } else {
+                    content.style.display = "block";
+                }
+            });
+        }
+    });
+    document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('.nav');
+
+            navToggle.addEventListener('click', function() {
+                nav.classList.toggle('active');
+            });
+
+            const toggleButtons = document.querySelectorAll('.toggle-references');
+            const references = document.querySelectorAll('.references');
+
+            references.forEach(ref => ref.style.display = 'none');
+
+            toggleButtons.forEach((button, index) => {
+                button.addEventListener('click', function() {
+                    const ref = references[index];
+                    if (ref.style.display === 'none') {
+                        ref.style.display = 'block';
+                    } else {
+                        ref.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+        <script
+        src="https://www.chatbase.co/embed.min.js"
+        chatbotId="GuXBlYDx3Cep5iuuCVsPm"
+        domain="www.chatbase.co"
+        defer>
+        </script>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>

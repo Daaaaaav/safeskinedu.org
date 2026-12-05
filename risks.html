@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APD Pencegah Penyakit Kulit Akibat Kerja - SafeSkinEdu.org</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/config.json">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <header>
+        <h1>SafeSkinEdu.org</h1>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <img src="images/logo (2).png" class="logo-left" alt="SafeSkinEdu.org">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="video.html">About Us</a></li>
+                <li><a href="about.html">Penyakit Kulit Akibat Kerja</a></li>
+                <li><a href="apd.html">Pengertian APD</a></li>
+                <li><a href="usage.html">Penggunaan APD yang Tepat</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="risks">
+        <h2>APD yang Dapat Digunakan untuk Mencegah Penyakit Kulit Akibat Kerja</h2>
+        <p>Klik pada gambar untuk melihat dalam ukuran penuh:</p>
+        <div class="card-container">
+            <div class="card">
+                <img src="images/stp.jpg" class="card-img" alt="Sarung Tangan Pelindung (Protective Gloves)" data-lightbox="lightbox">
+                <div class="card-body">
+                     <h5 class="card-title">Sarung Tangan Pelindung (Protective Gloves)</h5>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/pl.jpg" class="card-img" alt="Pelindung Lengan (Arm Guards)" data-lightbox="lightbox">
+                <div class="card-body">
+                     <h5 class="card-title">Pelindung Lengan (Arm Guards)</h5>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/sp.jpg" class="card-img" alt="Sepatu Pelindung (Protective Footwear)" data-lightbox="lightbox">
+                <div class="card-body">
+                     <h5 class="card-title">Sepatu Pelindung (Protective Footwear)</h5>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/pwm.jpg" class="card-img" alt="Pelindung Wajah dan Mata (Face and Eye Protection)" data-lightbox="lightbox">
+                <div class="card-body">
+                     <h5 class="card-title">Pelindung Wajah dan Mata (Face and Eye Protection)</h5>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/bp.png" class="card-img" alt="Baju Pelindung (Protective Suit)" data-lightbox="lightbox">
+                <div class="card-body">
+                     <h5 class="card-title">Baju Pelindung (Protective Suit)</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+       <span class="close">&times;</span>
+       <img class="lightbox-img" src="" alt="">
+   </div>
+
+   <footer id="footer">
+       <p>&copy; 2026 SafeSkinEdu.org Website</p>
+   </footer>
+
+   <script>       document.addEventListener('DOMContentLoaded', function() {
+       const navToggle = document.querySelector('.nav-toggle');
+       const nav = document.querySelector('.nav');
+
+        navToggle.addEventListener('click', function() {
+            nav.classList.toggle('active');
+        });
+    });</script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

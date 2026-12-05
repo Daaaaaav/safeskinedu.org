@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penggunaan APD yang Tepat - SafeSkinEdu.org</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/config.json">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <header>
+        <h1>SafeSkinEdu.org</h1>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <img src="images/logo (2).png" class="logo-left" alt="SafeSkinEdu.org">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="video.html">About Us</a></li>
+                <li><a href="about.html">Penyakit Kulit Akibat Kerja</a></li>
+                <li><a href="apd.html">Pengertian APD</a></li>
+                <li><a href="risks.html">APD Pencegah Penyakit Kulit Akibat Kerja</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="usage">
+        <h2>Penggunaan Alat Pelindung Diri (APD) yang Tepat</h2>
+        <button type="button" class="collapsible">Langkah Memakai Alat Pelindung Diri (APD)</button>
+        <div class="content">
+            <p>Langkah-Langkah Menggunakan Alat Pelindung Diri (APD):</p>
+            <ol>
+                <li>Pakai terlebih dahulu baju pelindung dan sepatu pelindung.</li>
+                <li>Cuci tangan menggunakan sabun atau hand sanitizer.</li>
+                <li>Pakai masker pelindung medis (N95).</li>
+                <li>Pakai kacamata pelindung.</li>
+                <li>Pakai sarung tangan.</li>
+            </ol>
+        </div>
+        <button type="button" class="collapsible">Langkah Melepaskan Alat Pelindung Diri (APD)</button>
+        <div class="content">
+            <p>Langkah-Langkah Melepaskan Alat Pelindung Diri (APD):</p>
+            <ol>
+                <li>Ganti sarung tangan.</li>
+                <li>Lepaskan pakaian pelindung.</li>
+                <li>Lepaskan kacamata pelindung.</li>
+                <li>Lepaskan masker.</li>
+                <li>Lepaskan sarung tangan.</li>
+            </ol>
+        </div>
+        <p>Terakhir diperbaharui: 07 Agustus 2026</p>
+        <p>Ditinjau oleh: Manuela Rahayaan, dr. Dr. Reza Yuridian Purwoko, SpDVE FINSDV FAADV, dr. Ivan Adrian Montolalu, MKKK, Davina Ritzky Amarina</p>
+        <button class="toggle-references">Referensi</button>
+        <div class="references">
+            <!-- RESTORE CHECK: only the first reference was fully visible in the documentation screenshot. -->
+            <p><i>Verbeek, J. H., Rajamaki, B., Ijaz, S., Sauni, R., Toomey, E., Blackwood, B., Tikka, C., Ruotsalainen, J. H., &amp; Kilinc Balci, F. S. (2020). Personal protective equipment for preventing highly infectious diseases due to exposure to contaminated body fluids in healthcare staff. The Cochrane database of systematic reviews, 4(4), CD011621. https://doi.org/10.1002/14651858.CD011621.pub4</i></p>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 SafeSkinEdu.org Website</p>
+    </footer>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var coll = document.getElementsByClassName("collapsible");
+        for (var i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.display === "block") {
+                    content.style.display = "none";
+                } else {
+                    content.style.display = "block";
+                }
+            });
+        }
+
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.nav');
+
+        navToggle.addEventListener('click', function() {
+            nav.classList.toggle('active');
+        });
+
+        const toggleButtons = document.querySelectorAll('.toggle-references');
+        const references = document.querySelectorAll('.references');
+
+        references.forEach(ref => ref.style.display = 'none');
+
+        toggleButtons.forEach((button, index) => {
+            button.addEventListener('click', function() {
+                const ref = references[index];
+                if (ref.style.display === 'none') {
+                    ref.style.display = 'block';
+                } else {
+                    ref.style.display = 'none';
+                }
+            });
+        });
+    });
+    </script>
+    <script src="https://www.chatbase.co/embed.min.js" chatbotId="GuXBlYDx3Cep5iuuCVsPm" domain="www.chatbase.co" defer></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
